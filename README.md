@@ -18,8 +18,8 @@ You need [Python 3](https://www.python.org/downloads/) and Git.
 1. Download the project:
 
    ```bash
-   git clone https://github.com/Jeffrey55661/python-final-project-2024.git
-   cd python-final-project-2024
+   git clone https://github.com/Jeffrey55661/python-quizz-app.git
+   cd python-quizz-app
    ```
 
 2. Install Flask:
